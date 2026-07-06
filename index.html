@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>バースプラン 作成テンプレート</title>
+<script src="https://cdn.tailwindcss.com"></script>
+<style>
+  @media print {
+    .no-print { display: none !important; }
+    body { background: white; }
+    .print-section { break-inside: avoid; }
+  }
+</style>
+</head>
+<body class="bg-pink-50 min-h-screen">
+<div class="max-w-3xl mx-auto px-4 py-8">
+  <header class="text-center mb-8">
+    <h1 class="text-3xl font-bold text-pink-700">🌸 バースプラン 作成テンプレート</h1>
+    <p class="text-pink-500 mt-2">大切な出産を産院スタッフに伝えるためのプラン</p>
+  </header>
+
+  <!-- 基本情報 -->
+  <div class="bg-white rounded-2xl shadow p-6 mb-4 print-section">
+    <h2 class="text-lg font-bold text-pink-700 mb-4">👤 基本情報</h2>
+    <div class="grid grid-cols-2 gap-4">
+      <div>
+        <label class="block text-sm font-medium text-gray-700 mb-1" for="name">お名前</label>
+        <input id="name" type="text" class="w-full border rounded-lg px-3 py-2 focus:outline-none focus:ring-2 focus:ring-pink-400" placeholder="山田 花子">
+      </div>
+      <div>
+        <label class="block text-sm font-medium text-gray-700 mb-1" for="due-date">予定日</label>
+        <input id="due-date" type="date" class="w-full border rounded-lg px-3 py-2 focus:outline-none focus:ring-2 focus:ring-pink-400">
+      </div>
+    </div>
+  </div>
+
+  <!-- セクション1: 分娩場所・方法 -->
+  <div class="bg-white rounded-2xl shadow p-6 mb-4 print-section">
+    <h2 class="text-lg font-bold text-pink-700 mb-4">① 分娩場所・方法の希望</h2>
+    <div class="mb-3">
+      <label class="block text-sm font-medium text-gray-700 mb-2">分娩方法</label>
+      <div class="flex flex-wrap gap-3">
+        <label class="flex items-center gap-2 cursor-pointer"><input type="radio" name="delivery-method" value="自然分娩" class="accent-pink-500"> 自然分娩</label>
+        <label class="flex items-center gap-2 cursor-pointer"><input type="radio" name="delivery-method" value="和痛分娩（硬膜外麻酔）" class="accent-pink-500"> 和痛分娩（硬膜外麻酔）</label>
+        <label class="flex items-center gap-2 cursor-pointer"><input type="radio" name="delivery-method" value="帝王切開予定" class="accent-pink-500"> 帝王切開予定</label>
+        <label class="flex items-center gap-2 cursor-pointer"><input type="radio" name="delivery-method" value="未定・相談したい" class="accent-pink-500"> 未定・相談したい</label>
+      </div>
+    </div>
+    <div>
+      <label class="block text-sm font-medium text-gray-700 mb-1" for="birth-setting">分娩環境の希望（照明・音楽等）</label>
+      <textarea id="birth-setting" rows="2" class="w-full border rounded-lg px-3 py-2 focus:outline-none focus:ring-2 focus:ring-pink-400" placeholder="例：照明は暗め希望、好きな音楽をかけたい等"></textarea>
+    </div>
+  </div>
+
+  <!-- セクション2: 立会い -->
+  <div class="bg-white rounded-2xl shadow p-6 mb-4 print-section">
+    <h2 class="text-lg font-bold text-pink-700 mb-4">② 立会い希望</h2>
+    <div class="mb-3">
+      <label class="block text-sm font-medium text-gray-700 mb-2">立会い人</label>
+      <div class="flex flex-wrap gap-3">
+        <label class="flex items-center gap-2"><input type="checkbox" class="accent-pink-500" value="配偶者・パートナー"> 配偶者・パートナー</label>
+        <label class="flex items-center gap-2"><input type="checkbox" class="accent-pink-500" value="実母"> 実母</label>
+        <label class="flex items-center gap-2"><input type="checkbox" class="accent-pink-500" value="義母"> 義母</label>
+        <label class="flex items-center gap-2"><input type="checkbox" class="accent-pink-500" value="友人"> 友人</label>
+        <label class="flex items-center gap-2"><input type="checkbox" class="accent-pink-500" value="立会いなし"> 立会いなし</label>
+      </div>
+    </div>
+    <div>
+      <label class="block text-sm font-medium text-gray-700 mb-1" for="witness-note">立会いについての補足</label>
+      <textarea id="witness-note" rows="2" class="w-full border rounded-lg px-3 py-2 focus:outline-none focus:ring-2 focus:ring-pink-400" placeholder="例：分娩室への入室タイミング、撮影の可否等"></textarea>
+    </div>
+  </div>
+
+  <!-- セクション3: 痛み管理 -->
+  <div class="bg-white rounded-2xl shadow p-6 mb-4 print-section">
+    <h2 class="text-lg font-bold text-pink-700 mb-4">③ 痛み管理の希望</h2>
+    <div class="mb-3">
+      <label class="block text-sm font-medium text-gray-700 mb-2">痛みへの対処法</label>
+      <div class="flex flex-wrap gap-3">
+        <label class="flex items-center gap-2"><input type="checkbox" class="accent-pink-500" value="できるだけ自然に"> できるだけ自然に</label>
+        <label class="flex items-center gap-2"><input type="checkbox" class="accent-pink-500" value="硬膜外麻酔を希望"> 硬膜外麻酔を希望</label>
+        <label class="flex items-center gap-2"><input type="checkbox" class="accent-pink-500" value="笑気ガスを希望"> 笑気ガスを希望</label>
+        <label class="flex items-center gap-2"><input type="checkbox" class="accent-pink-500" value="水中分娩を希望"> 水中分娩を希望</label>
+        <label class="flex items-center gap-2"><input type="checkbox" class="accent-pink-500" value="会陰切開を避けたい"> 会陰切開を避けたい</label>
+      </div>
+    </div>
+    <div>
+      <label class="block text-sm font-medium text-gray-700 mb-1" for="pain-note">痛み管理の補足</label>
+      <textarea id="pain-note" rows="2" class="w-full border rounded-lg px-3 py-2 focus:outline-none focus:ring-2 focus:ring-pink-400" placeholder="例：どうしても辛いときは相談なく処置して構いません等"></textarea>
+    </div>
+  </div>
+
+  <!-- セクション4: 緊急時 -->
+  <div class="bg-white rounded-2xl shadow p-6 mb-4 print-section">
+    <h2 class="text-lg font-bold text-pink-700 mb-4">④ 緊急時の希望</h2>
+    <div>
+      <label class="block text-sm font-medium text-gray-700 mb-1" for="emergency">緊急時の対応方針</label>
+      <textarea id="emergency" rows="3" class="w-full border rounded-lg px-3 py-2 focus:outline-none focus:ring-2 focus:ring-pink-400" placeholder="例：赤ちゃんの安全を最優先にしてください。緊急帝王切開の場合は配偶者に連絡後処置してください。"></textarea>
+    </div>
+  </div>
+
+  <!-- セクション5: 新生児ケア -->
+  <div class="bg-white rounded-2xl shadow p-6 mb-4 print-section">
+    <h2 class="text-lg font-bold text-pink-700 mb-4">⑤ 新生児ケアの希望</h2>
+    <div class="mb-3">
+      <label class="block text-sm font-medium text-gray-700 mb-2">出産後すぐに希望すること</label>
+      <div class="flex flex-wrap gap-3">
+        <label class="flex items-center gap-2"><input type="checkbox" class="accent-pink-500" value="カンガルーケア"> カンガルーケア</label>
+        <label class="flex items-center gap-2"><input type="checkbox" class="accent-pink-500" value="へその緒は自分で切りたい"> へその緒は自分で切りたい</label>
+        <label class="flex items-center gap-2"><input type="checkbox" class="accent-pink-500" value="すぐに母乳を与えたい"> すぐに母乳を与えたい</label>
+        <label class="flex items-center gap-2"><input type="checkbox" class="accent-pink-500" value="写真・動画を撮りたい"> 写真・動画を撮りたい</label>
+      </div>
+    </div>
+    <div class="mb-3">
+      <label class="block text-sm font-medium text-gray-700 mb-2">授乳方針</label>
+      <div class="flex gap-4">
+        <label class="flex items-center gap-2"><input type="radio" name="feeding" value="完全母乳" class="accent-pink-500"> 完全母乳希望</label>
+        <label class="flex items-center gap-2"><input type="radio" name="feeding" value="混合" class="accent-pink-500"> 混合OK</label>
+        <label class="flex items-center gap-2"><input type="radio" name="feeding" value="ミルク" class="accent-pink-500"> ミルク希望</label>
+      </div>
+    </div>
+  </div>
+
+  <!-- セクション6: その他メモ -->
+  <div class="bg-white rounded-2xl shadow p-6 mb-6 print-section">
+    <h2 class="text-lg font-bold text-pink-700 mb-4">⑥ その他・伝えたいこと</h2>
+    <textarea id="other-notes" rows="4" class="w-full border rounded-lg px-3 py-2 focus:outline-none focus:ring-2 focus:ring-pink-400" placeholder="アレルギー、宗教上の禁忌、スタッフへのお願い等、自由にご記入ください"></textarea>
+  </div>
+
+  <!-- ボタン -->
+  <div class="flex flex-col sm:flex-row gap-3 no-print">
+    <button onclick="savePlan()" class="flex-1 bg-pink-600 text-white py-3 rounded-xl font-bold hover:bg-pink-700 transition-colors" aria-label="バースプランを保存">
+      💾 保存する
+    </button>
+    <button onclick="loadPlan()" class="flex-1 bg-purple-100 text-purple-700 py-3 rounded-xl font-bold hover:bg-purple-200 transition-colors" aria-label="保存済みプランを読み込む">
+      📂 読み込む
+    </button>
+    <button onclick="window.print()" class="flex-1 bg-white border-2 border-pink-400 text-pink-600 py-3 rounded-xl font-bold hover:bg-pink-50 transition-colors" aria-label="印刷用プレビュー">
+      🖨️ 印刷する
+    </button>
+  </div>
+  <div id="save-msg" class="text-center text-green-600 font-medium mt-3 hidden">保存しました！</div>
+</div>
+
+<script>
+const KEY = "birth-plan-data";
+
+function collectData() {
+  const checks = {};
+  document.querySelectorAll('input[type="checkbox"]').forEach(cb => {
+    const group = cb.closest("[data-group]")?.dataset.group || cb.closest("div").querySelector(".text-sm.font-medium")?.textContent || "other";
+    if (!checks[group]) checks[group] = [];
+    if (cb.checked) checks[group].push(cb.value);
+  });
+  return {
+    name: document.getElementById("name").value,
+    dueDate: document.getElementById("due-date").value,
+    deliveryMethod: document.querySelector('input[name="delivery-method"]:checked')?.value || "",
+    birthSetting: document.getElementById("birth-setting").value,
+    witnessNote: document.getElementById("witness-note").value,
+    painNote: document.getElementById("pain-note").value,
+    emergency: document.getElementById("emergency").value,
+    feeding: document.querySelector('input[name="feeding"]:checked')?.value || "",
+    otherNotes: document.getElementById("other-notes").value,
+    checkboxStates: Array.from(document.querySelectorAll('input[type="checkbox"]')).map(cb => cb.checked),
+    radioDelivery: document.querySelector('input[name="delivery-method"]:checked')?.value,
+    radioFeeding: document.querySelector('input[name="feeding"]:checked')?.value,
+  };
+}
+
+function savePlan() {
+  const data = collectData();
+  localStorage.setItem(KEY, JSON.stringify(data));
+  const msg = document.getElementById("save-msg");
+  msg.classList.remove("hidden");
+  setTimeout(() => msg.classList.add("hidden"), 2000);
+}
+
+function loadPlan() {
+  const raw = localStorage.getItem(KEY);
+  if (!raw) { alert("保存されたプランがありません"); return; }
+  const data = JSON.parse(raw);
+  document.getElementById("name").value = data.name || "";
+  document.getElementById("due-date").value = data.dueDate || "";
+  document.getElementById("birth-setting").value = data.birthSetting || "";
+  document.getElementById("witness-note").value = data.witnessNote || "";
+  document.getElementById("pain-note").value = data.painNote || "";
+  document.getElementById("emergency").value = data.emergency || "";
+  document.getElementById("other-notes").value = data.otherNotes || "";
+  if (data.radioDelivery) {
+    const r = document.querySelector(`input[name="delivery-method"][value="${data.radioDelivery}"]`);
+    if (r) r.checked = true;
+  }
+  if (data.radioFeeding) {
+    const r = document.querySelector(`input[name="feeding"][value="${data.radioFeeding}"]`);
+    if (r) r.checked = true;
+  }
+  const cbs = document.querySelectorAll('input[type="checkbox"]');
+  if (data.checkboxStates) {
+    cbs.forEach((cb, i) => { cb.checked = !!data.checkboxStates[i]; });
+  }
+}
+
+// Auto-load on start
+const saved = localStorage.getItem(KEY);
+if (saved) loadPlan();
+</script>
+</body>
+</html>
